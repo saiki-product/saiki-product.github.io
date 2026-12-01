@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Sai Kishore, product manager. How I work, and how I think, in five small games."><meta property="og:type" content="website"><meta property="og:url" content="https://saiki-product.github.io/"><meta property="og:title" content="Sai Kishore, Product Manager"><meta property="og:description" content="Sai Kishore, product manager. How I work, and how I think, in five small games."><meta property="og:image" content="https://saiki-product.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image"><style>[hidden]{display:none!important}</style>
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>Sai Kishore Playground</title>
+<title>Sai Kishore, Product Manager</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
 <style>
 /* Layout: six full-width play scenes, stage first and words second; one ball (the user) runs through all of them. Teal helps the user, amber is friction or risk. */
@@ -12,7 +12,7 @@
 .wrap{max-width:62rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:1.25rem 4rem}
 h1,h2{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(2.5rem,8vw,5rem);max-width:12ch}h2{font-size:clamp(1.7rem,4.4vw,2.6rem)}
 p{margin:0;max-width:54ch;text-wrap:pretty}a{color:var(--teal)}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;align-items:center}.top strong{font-family:var(--display);font-size:1.1rem}.top .row{gap:.4rem 1rem}#theme{min-width:7.6rem;padding:.45rem .8rem;font-size:.95rem;border-color:var(--line);color:var(--ink)}.top a{padding:.6rem 0;color:var(--ink)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;align-items:center}.top strong{font-family:var(--display);font-size:1.1rem}.top .row{gap:.4rem 1rem}#theme{min-width:44px;padding:0;border:0;font-size:1.35rem;line-height:1}.top a{padding:.6rem 0;color:var(--ink)}
 .hero{display:grid;gap:1.25rem;padding-block:clamp(2rem,6vw,4rem) 1.5rem}.lead{font-size:1.2rem;color:var(--soft)}
 .scene{padding-block:2.5rem;border-top:1px solid var(--line);display:grid;gap:1rem}
 .stage{background:var(--stage);border:1px solid var(--line);padding:clamp(.75rem,2.5vw,1.5rem);display:grid;gap:.9rem}.stage svg{width:100%;height:auto;display:block;max-height:22rem}
@@ -42,7 +42,7 @@ svg .dk{fill:#1d1403;font-weight:700}svg .lt{fill:var(--on);font-weight:700}svg 
 </style>
 </head><body>
 <div class="wrap">
-<header class="top"><strong>Sai Kishore</strong><div class="row"><a href="#proof">Skip to proof</a><button type="button" id="theme">Dark mode</button></div></header>
+<header class="top"><strong>Sai Kishore</strong><div class="row"><a href="#proof">Skip to proof</a><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">🌙</button></div></header>
 <main>
 <section class="hero"><h1>Good products get out of the way.</h1><p class="lead">I'm a product manager. Here is how I think, starting with how I work, then five small games where the ball is a user trying to return an online order. About three minutes.</p></section>
 
@@ -121,7 +121,7 @@ document.querySelectorAll('[data-r]').forEach(function(b){b.addEventListener('cl
 function go(box,cells,gap,step,end,tok){var d=box.querySelector('.dotb'),i=0;function at(c){d.style.left=(c.offsetLeft+c.offsetWidth-4)+'px';d.style.top=(c.offsetTop+4)+'px'}d.hidden=false;(function n(){if(tok&&tok!==rt)return;if(i>=cells.length){end();return}at(cells[i]);step(i);i++;setTimeout(n,still?60:gap)})()}
 var ra=false;$('runA').addEventListener('click',function(){if(ra)return;ra=true;var c=$('relay').querySelectorAll('.cell'),n=['Idea','PRD written','Waiting on design','Waiting on engineering','Waiting on QA','Waiting on data'];go($('relay'),c,1100,function(i){say('sa',n[i]+(i>1?'. Hand-off '+(i-1):'')+'.',i>1?'bad':'')},function(){ra=false;$('relay').querySelector('.dotb').hidden=true;say('sa','4 hand-offs, and the evidence came last.','bad')})});
 $('runB').addEventListener('click',function(){var tok=++rt,k=['users','data','code','decide','proto','qa','eng','meas'],c=k.map(function(x){return document.querySelector('[data-r="'+x+'"]')});go($('ring'),c,750,function(i){mark(k[i]);say('sb',T[k[i]],'good')},function(){mark('');$('ring').querySelector('.dotb').hidden=true;say('sb','1 hand-off, and the evidence came first.','good')},tok)});
-var root=document.documentElement,mq=matchMedia('(prefers-color-scheme:dark)');function dark(){return root.dataset.theme?root.dataset.theme==='dark':mq.matches}function lab(){$('theme').textContent=dark()?'Light mode':'Dark mode'}
+var root=document.documentElement,mq=matchMedia('(prefers-color-scheme:dark)');function dark(){return root.dataset.theme?root.dataset.theme==='dark':mq.matches}function lab(){var t=$('theme'),l='Switch to '+(dark()?'light':'dark')+' mode';t.textContent=dark()?'☀️':'🌙';t.title=l;t.setAttribute('aria-label',l)}
 try{var sv=localStorage.getItem('theme');if(sv==='dark'||sv==='light')root.dataset.theme=sv}catch(e){}
 lab();mq.addEventListener('change',lab);new MutationObserver(lab).observe(root,{attributes:true,attributeFilter:['data-theme']});
 $('theme').addEventListener('click',function(){var t=dark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}});
