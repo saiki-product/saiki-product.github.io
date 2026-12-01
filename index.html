@@ -12,7 +12,7 @@
 .wrap{max-width:62rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:.5rem 4rem}
 h1,h2{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(2.5rem,8vw,5rem);max-width:12ch}h2{font-size:clamp(1.7rem,4.4vw,2.6rem)}
 p{margin:0;max-width:54ch;text-wrap:pretty}a{color:var(--teal)}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;align-items:center}.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding-block:.5rem;border-image:linear-gradient(var(--bg) calc(100% - 1px),var(--line) 0) fill 0/0/0 100vmax}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}section[id]{scroll-margin-top:3.75rem}.top strong{font-family:var(--display);font-size:1.1rem}.top .ic{width:44px;height:44px;padding:0;display:grid;place-content:center;font-size:1.35rem;line-height:1;text-decoration:none}.top .row{gap:.2rem .5rem}#theme{min-width:44px;padding:0;border:0;font-size:1.35rem;line-height:1}.top a{padding:.6rem 0;color:var(--ink)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;align-items:center}.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding-block:.5rem;border-image:linear-gradient(var(--bg) calc(100% - 1px),var(--line) 0) fill 0/0/0 100vmax}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}section[id]{scroll-margin-top:3.75rem}.top strong{font-family:var(--display);font-size:1.1rem}.top .me{text-decoration:none}.top .me:hover{color:var(--teal)}.top .ic{width:44px;height:44px;padding:0;display:grid;place-content:center;font-size:1.35rem;line-height:1;text-decoration:none}.top .row{gap:.2rem .5rem}#theme{min-width:44px;padding:0;border:0;font-size:1.35rem;line-height:1}.top a{padding:.6rem 0;color:var(--ink)}
 .hero{display:grid;gap:1.25rem;padding-block:clamp(2rem,6vw,4rem) 1.5rem}.lead{font-size:1.2rem;color:var(--soft)}
 .scene{padding-block:2.5rem;border-top:1px solid var(--line);display:grid;gap:1rem}
 .stage{background:var(--stage);border:1px solid var(--line);padding:clamp(.75rem,2.5vw,1.5rem);display:grid;gap:.9rem}.stage svg{width:100%;height:auto;display:block;max-height:22rem}
@@ -42,7 +42,7 @@ svg .dk{fill:#1d1403;font-weight:700}svg .lt{fill:var(--on);font-weight:700}svg 
 </style>
 </head><body>
 <div class="wrap">
-<header class="top"><strong>Sai Kishore</strong><div class="row"><a href="#proof">Skip to proof</a><a class="ic" href="#contact" aria-label="Contact me" title="Contact me">✉️</a><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">🌙</button></div></header>
+<header class="top"><a class="me" href="#top" title="Back to top"><strong>Sai Kishore</strong></a><div class="row"><a href="#proof">Skip to proof</a><a class="ic" href="#contact" aria-label="Contact me" title="Contact me">✉️</a><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">🌙</button></div></header>
 <main>
 <section class="hero"><h1>Good products get out of the way.</h1><p class="lead">I'm a product manager. Here is how I think, starting with how I work, then five small games where the ball is a user trying to return an online order. About three minutes.</p></section>
 
